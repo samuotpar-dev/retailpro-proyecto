@@ -19,8 +19,8 @@ ORDER BY v.fecha_venta, v.id_venta;
 
 -- Casos sin ventas, necesarios para las consultas 2 y 3
 INSERT INTO clientes (id_cliente, nombre, email, ciudad, fecha_registro) VALUES
- (6, 'Julián Ortiz', 'julian@gmail.com', 'Salta',   '2024-03-20'),
- (7, 'Sofía Paz',    'sofia@gmail.com',  'Neuquén', '2024-03-22');
+ (6, 'Julián Ortiz', 'julian@mail.com', 'Salta',   '2024-03-20'),
+ (7, 'Sofía Paz',    'sofia@mail.com',  'Neuquén', '2024-03-22');
 
 INSERT INTO productos (id_producto, nombre_producto, id_categoria, precio, stock, activo) VALUES
  (7, 'Webcam HD', 2, 65.00, 25, 1);

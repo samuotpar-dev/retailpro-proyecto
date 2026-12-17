@@ -45,11 +45,11 @@ INSERT INTO categorias (id_categoria, nombre_categoria, descripcion) VALUES
  (4, 'Almacenamiento', 'Discos y memorias');
 
 INSERT INTO clientes (id_cliente, nombre, email, ciudad, fecha_registro) VALUES
- (1, 'María López',  'maria@gmail.com',  'Buenos Aires', '2024-01-05'),
- (2, 'Carlos Ruiz',  'carlos@gmail.com', 'Córdoba',      '2024-01-10'),
- (3, 'Ana Gómez',    'ana@gmail.com',    'Rosario',      '2024-02-01'),
- (4, 'Pedro Sanz',   'pedro@gmail.com',  'Mendoza',      '2024-02-15'),
- (5, 'Laura Torres', 'laura@gmail.com',  'Tucumán',      '2024-03-01');
+ (1, 'María López',  'maria@mail.com',  'Buenos Aires', '2024-01-05'),
+ (2, 'Carlos Ruiz',  'carlos@mail.com', 'Córdoba',      '2024-01-10'),
+ (3, 'Ana Gómez',    'ana@mail.com',    'Rosario',      '2024-02-01'),
+ (4, 'Pedro Sanz',   'pedro@mail.com',  'Mendoza',      '2024-02-15'),
+ (5, 'Laura Torres', 'laura@mail.com',  'Tucumán',      '2024-03-01');
 
 INSERT INTO productos (id_producto, nombre_producto, id_categoria, precio, stock, activo) VALUES
  (1, 'Laptop Pro 15',      1, 1200.00, 15, 1),
