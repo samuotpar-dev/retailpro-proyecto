@@ -1,15 +1,10 @@
-﻿-- Motor utilizado: SQL Server (SSMS)
--- Base de datos: Ventas_Tech_DB (crearla y seleccionarla antes de correr el script: CREATE DATABASE Ventas_Tech_DB;)
-
--- === SECCIÓN 1: DROP ===
--- Orden inverso a las dependencias: primero las tablas que tienen FK.
+﻿-- === SECCIÓN 1: DROP ===
 DROP TABLE IF EXISTS ventas;
 DROP TABLE IF EXISTS productos;
 DROP TABLE IF EXISTS clientes;
 DROP TABLE IF EXISTS categorias;
 
 -- === SECCIÓN 2: CREATE ===
--- Primero las dimensiones, al final la tabla de hechos.
 CREATE TABLE categorias (
     id_categoria     INT           PRIMARY KEY,
     nombre_categoria VARCHAR(50)   NOT NULL,
@@ -43,7 +38,6 @@ CREATE TABLE ventas (
 );
 
 -- === SECCIÓN 3: INSERT ===
--- Primero las tablas sin dependencias.
 INSERT INTO categorias (id_categoria, nombre_categoria, descripcion) VALUES
  (1, 'Computación',    'Laptops, PCs y monitores'),
  (2, 'Accesorios',     'Periféricos y complementos'),
@@ -78,7 +72,7 @@ INSERT INTO ventas (id_venta, id_cliente, id_producto, cantidad, precio_unitario
  (10, 5, 3, 2,  450.00, '2024-03-15');
 
 -- === SECCIÓN 4: VALIDACIÓN ===
-SELECT * FROM categorias;   -- esperado: 4 filas
-SELECT * FROM clientes;     -- esperado: 5 filas
-SELECT * FROM productos;    -- esperado: 6 filas
-SELECT * FROM ventas;       -- esperado: 10 filas
+SELECT * FROM categorias;
+SELECT * FROM clientes;
+SELECT * FROM productos;
+SELECT * FROM ventas;
